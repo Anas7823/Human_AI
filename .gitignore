@@ -1,0 +1,12 @@
+.venv
+archive
+archive.zip
+img_align_celeba
+training_checkpoints
+training_checkpoints_pytorch
+generator_final_celeba.h5
+generator_PYTORCH_celeba.pth
+discriminator_PYTORCH_celeba.pth
+discriminator_final_celeba.h5
+discriminator_celeba_dataset900img.h5
+generator_celeba_dataset900img.h5
